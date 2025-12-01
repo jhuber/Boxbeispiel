@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Box Beispiel</title>
+    <style>
+      #container {
+        display: flex;
+        width: 100%;
+        gap: 10px;
+        flex-wrap: wrap;
+      }
+
+      .item {
+        width: 200px;
+        height: 200px;
+      }
+    </style>
+    <script src="script.js"></script>
+  </head>
+  <body>
+    <button onclick="addItem()">Add Div</button>
+    <button onclick="removeItem()">Remove Div</button>
+    <span id="boxcounter">0</span>
+    <div id="container"></div>
+  </body>
+</html>
